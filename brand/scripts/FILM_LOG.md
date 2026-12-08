@@ -6,3 +6,4 @@ Satu baris per episode yang sudah difilmkan: Ep, judul, tanggal, status.
 | 2 | Mesinnya Belum Ada, Ia Tetap Menulis (Ada Lovelace) | 2026-12-04 | 63,13 s | selesai (v2 dengan kalimat penjelasan coding di awal); suara edge-tts Ardi (kredit ElevenLabs habis), perlu cek pelafalan Babbage dan Bernoulli |
 | 3 | Berani Menyanggupi, Lalu Membuktikan (Bill Gates dan Paul Allen) | 2026-12-06 | 59,25 s | selesai; suara edge-tts Ardi (kredit ElevenLabs habis, diminta "suara lemo"), perlu cek pelafalan nama |
 | 5 | Idemu Dibilang Kabur? Begini Web Dimulai (Tim Berners-Lee) | 2026-12-07 | 54,29 s | selesai; suara ElevenLabs Alvar (8 baris tersimpan di brand/voice/ep5), -14,1 LUFS; perlu cek pelafalan CERN dan Berners-Lee |
+| 6 | Awalnya Cuma Iseng, Sekarang Ada di Ponselmu (Linus Torvalds) | 2026-12-08 | 59,37 s | selesai; suara ElevenLabs Alvar (8 baris tersimpan di brand/voice/ep6), -14,2 LUFS; perlu cek pelafalan Torvalds, Usenet, GPL; tahun GPL (1992) perlu dicek ulang |
