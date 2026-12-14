@@ -3,5 +3,6 @@
  "s2": "Toko sewa kebaya biasanya mencatat booking di buku dan chat. Kebaya yang sama bisa terjanjikan ke dua orang tanpa ada yang sadar.",
  "s3": "Padahal kebaya tidak bisa langsung disewa lagi. Ia perlu waktu untuk persiapan dan dicuci setelah dipakai.",
  "s4": "Jadi di Estella, setiap booking mengunci kebaya selama tiga hari persiapan, empat hari sewa, dan tiga hari setelahnya.",
- "s5": "Kalau ada booking lain yang jadwalnya bertabrakan pada kebaya yang sama, server menolaknya saat itu juga, sebelum tersimpan."
+ "s5": "Kalau ada booking lain yang jadwalnya bertabrakan pada kebaya yang sama, server menolaknya saat itu juga, sebelum tersimpan.",
+ "s6": "Pelanggan mendapat jadwal yang pasti, dan staf tidak perlu lagi mengecek buku catatan."
 }
