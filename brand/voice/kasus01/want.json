@@ -1,0 +1,9 @@
+{
+ "s1": "Barangnya sudah dikembalikan, kenapa rumah sakit masih ditagih?",
+ "s2": "Distributor alat kesehatan menitipkan barang di rumah sakit. Staf datang mengecek stok fisik, dan selisihnya dianggap pemakaian yang ditagihkan.",
+ "s3": "Kalau retur baru tercatat setelah barang sampai gudang pusat, cek stok hari itu membaca rak kosong sebagai pemakaian.",
+ "s4": "Jadi di sistem yang saya bangun, stok titipan di rumah sakit berkurang begitu retur dikirim, tanpa menunggu barang tiba.",
+ "s5": "Saat staf mengecek stok, angka sistem sudah sama dengan rak. Selisih pemakaian hanya dari barang yang benar-benar terpakai.",
+ "s6": "Invoice yang keluar akurat, dan rumah sakit tidak ditagih untuk barang yang sudah mereka kembalikan.",
+ "s7": "Punya usaha dengan stok titipan atau banyak gudang? Ceritakan alurnya ke One Station."
+}
