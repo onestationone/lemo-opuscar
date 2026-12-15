@@ -2,5 +2,6 @@
  "s1": "Stok tinggal satu, tapi dua staf mengambilnya bersamaan.",
  "s2": "Stok alat kesehatan berubah dari banyak dokumen: penerimaan, surat jalan, dan cek stok. Kalau tiap dokumen mengubah angka sendiri, stok bisa salah.",
  "s3": "Lebih buruk lagi, dua permintaan bersamaan bisa sama-sama membaca angka lama, lalu sama-sama mengurangi, dan stok jadi minus.",
- "s4": "Jadi di sistem yang saya bangun, semua perubahan stok lewat satu pintu. Barisnya dikunci, dicatat, dan diperbarui dalam satu transaksi."
+ "s4": "Jadi di sistem yang saya bangun, semua perubahan stok lewat satu pintu. Barisnya dikunci, dicatat, dan diperbarui dalam satu transaksi.",
+ "s5": "Dua permintaan bersamaan dilayani bergantian. Yang kedua membaca stok terbaru, dan ditolak bila stok tidak cukup."
 }
