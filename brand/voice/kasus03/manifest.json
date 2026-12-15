@@ -1,4 +1,5 @@
 {
  "s1": "Stok tinggal satu, tapi dua staf mengambilnya bersamaan.",
- "s2": "Stok alat kesehatan berubah dari banyak dokumen: penerimaan, surat jalan, dan cek stok. Kalau tiap dokumen mengubah angka sendiri, stok bisa salah."
+ "s2": "Stok alat kesehatan berubah dari banyak dokumen: penerimaan, surat jalan, dan cek stok. Kalau tiap dokumen mengubah angka sendiri, stok bisa salah.",
+ "s3": "Lebih buruk lagi, dua permintaan bersamaan bisa sama-sama membaca angka lama, lalu sama-sama mengurangi, dan stok jadi minus."
 }
