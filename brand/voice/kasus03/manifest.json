@@ -4,5 +4,6 @@
  "s3": "Lebih buruk lagi, dua permintaan bersamaan bisa sama-sama membaca angka lama, lalu sama-sama mengurangi, dan stok jadi minus.",
  "s4": "Jadi di sistem yang saya bangun, semua perubahan stok lewat satu pintu. Barisnya dikunci, dicatat, dan diperbarui dalam satu transaksi.",
  "s5": "Dua permintaan bersamaan dilayani bergantian. Yang kedua membaca stok terbaru, dan ditolak bila stok tidak cukup.",
- "s6": "Jumlah stok selalu sama dengan total riwayat pergerakannya, jadi selisih bisa dilacak ke dokumen asalnya."
+ "s6": "Jumlah stok selalu sama dengan total riwayat pergerakannya, jadi selisih bisa dilacak ke dokumen asalnya.",
+ "s7": "Punya gudang yang stoknya sering tidak cocok? Ceritakan alurnya ke One Station."
 }
