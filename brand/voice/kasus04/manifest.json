@@ -1,5 +1,6 @@
 {
  "s1": "Pelanggan bertanya lagi, pesananku sudah sampai mana sekarang?",
  "s2": "Di usaha garmen, satu pesanan melewati banyak tangan: desain, layout, sampel warna, produksi, sampai pengiriman. Statusnya sering hanya ada di chat.",
- "s3": "Akibatnya admin harus menanyai satu per satu, dan pelanggan menunggu jawaban yang belum tentu terbaru."
+ "s3": "Akibatnya admin harus menanyai satu per satu, dan pelanggan menunggu jawaban yang belum tentu terbaru.",
+ "s4": "Jadi di sistem yang saya bangun, tiap pesanan berjalan lewat tahap yang jelas, dari draf, desain, layout, sampel warna, produksi, sampai pengiriman."
 }
