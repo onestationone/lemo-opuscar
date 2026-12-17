@@ -1,5 +1,6 @@
 {
  "s1": "Siapa saja yang boleh tahu berapa untung proyekmu?",
  "s2": "Dalam proyek interior, tim menyusun RAB. Estimator perlu melihat biaya pokok, sedangkan margin dan harga jual hanya untuk pemilik.",
- "s3": "Kalau semua angka tampil di semua layar, harga jual bisa bocor ke tim yang tidak perlu tahu."
+ "s3": "Kalau semua angka tampil di semua layar, harga jual bisa bocor ke tim yang tidak perlu tahu.",
+ "s4": "Jadi di sistem yang saya bangun, estimator melihat HPP di RAB, tetapi margin, harga jual, penawaran, dan laba hanya terlihat oleh pemilik."
 }
