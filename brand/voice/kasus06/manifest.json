@@ -4,5 +4,6 @@
  "s3": "Masalahnya muncul saat dua staf membuat invoice dari pemakaian yang sama pada waktu yang sama. Dua-duanya bisa lolos.",
  "s4": "Jadi di sistem yang saya bangun, baris pemakaian dikunci saat invoice dibuat, dan hanya pemakaian yang belum tertagih yang bisa dipilih.",
  "s5": "Yang datang kedua menunggu, lalu melihat pemakaian itu sudah tertagih. Jadi tidak ada tagihan ganda.",
- "s6": "Bila invoice dibatalkan sebelum ada pembayaran, pemakaiannya dibuka kembali supaya bisa ditagih ulang."
+ "s6": "Bila invoice dibatalkan sebelum ada pembayaran, pemakaiannya dibuka kembali supaya bisa ditagih ulang.",
+ "s7": "Punya proses penagihan yang rawan ganda atau terlewat? Ceritakan alurnya ke One Station."
 }
