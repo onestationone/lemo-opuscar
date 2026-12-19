@@ -2,5 +2,6 @@
  "s1": "Rilis website salah, dan pelanggan sudah membuka halamannya.",
  "s2": "Setiap kali website diperbarui, ada risiko versi baru gagal jalan. Pengunjung melihat halaman error, sampai ada yang sadar dan memperbaikinya.",
  "s3": "Perbaikan biasanya dilakukan buru-buru, dan siapa pun yang sedang bertugas harus turun tangan.",
- "s4": "Jadi pada website katalog produk ini, setiap push ke cabang utama membangun rilis, menyiapkan server, lalu mengunggahnya lewat satu alur otomatis."
+ "s4": "Jadi pada website katalog produk ini, setiap push ke cabang utama membangun rilis, menyiapkan server, lalu mengunggahnya lewat satu alur otomatis.",
+ "s5": "Setelah rilis diaktifkan, sistem memeriksa kesehatannya. Kalau gagal, versi sebelumnya otomatis dipulihkan tanpa menunggu orang turun tangan."
 }
