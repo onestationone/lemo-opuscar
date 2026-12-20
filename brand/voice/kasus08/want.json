@@ -1,0 +1,9 @@
+{
+ "s1": "Belum bayar DP, apakah tanggal sewanya sudah aman?",
+ "s2": "Di toko sewa, permintaan dari website bisa masuk kapan saja. Kalau langsung mengunci tanggal, pelanggan yang tidak jadi bayar tetap menahan kebaya.",
+ "s3": "Akibatnya, pelanggan lain yang serius kehilangan tanggal itu. Toko pun rugi kesempatan.",
+ "s4": "Jadi di Estella, permintaan dari website masuk antrean dulu. Tanggal baru terkunci setelah admin mengonfirmasi DP lima puluh persen.",
+ "s5": "Saat dikonfirmasi, sistem membuat satu booking per produk dan mengunci tanggalnya. Katalog publik hanya menampilkan ketersediaan, tanpa data pelanggan.",
+ "s6": "Tanggal hanya terkunci untuk pelanggan yang sudah membayar, dan admin punya antrean yang rapi.",
+ "s7": "Ada usaha dengan pemesanan online yang perlu dikonfirmasi dulu? Ceritakan alurnya ke One Station."
+}
