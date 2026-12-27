@@ -6,5 +6,7 @@
  "s3": "Kalau semua jadwal dihitung ulang dengan aturan baru, booking yang sudah disepakati bisa tiba-tiba saling bertabrakan.",
  "s3_engine": "edge-tts",
  "s4": "Jadi di Estella, setiap booking menyimpan sendiri lama persiapan, sewa, dan cucinya sejak pertama kali dibuat.",
- "s4_engine": "edge-tts"
+ "s4_engine": "edge-tts",
+ "s5": "Saat pengaturan diubah, angka baru dipakai untuk booking berikutnya. Booking lama tetap aman di tanggal yang sudah disepakati.",
+ "s5_engine": "edge-tts"
 }
