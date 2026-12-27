@@ -10,5 +10,7 @@
  "s5": "Saat pengaturan diubah, angka baru dipakai untuk booking berikutnya. Booking lama tetap aman di tanggal yang sudah disepakati.",
  "s5_engine": "edge-tts",
  "s6": "Sari bisa menyesuaikan aturan toko kapan saja tanpa harus menelepon ulang pelanggan lama satu per satu.",
- "s6_engine": "edge-tts"
+ "s6_engine": "edge-tts",
+ "s7": "Aturan usahamu sering berubah mengikuti musim? Ceritakan alurnya ke One Station.",
+ "s7_engine": "edge-tts"
 }
