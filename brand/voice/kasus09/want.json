@@ -1,0 +1,9 @@
+{
+ "s1": "Pesanan sudah telat, tapi kamu baru tahu dari pelanggan?",
+ "s2": "Di usaha konveksi, puluhan pesanan bisa berjalan bersamaan. Satu pesanan yang macet di satu meja mudah sekali tenggelam tanpa ada yang sadar.",
+ "s3": "Akibatnya, keterlambatan baru terlihat saat tenggat sudah lewat. Waktu untuk mengejar sudah habis, dan pelanggan sudah kecewa.",
+ "s4": "Jadi di sistem yang saya bangun, setiap tahap punya batas hari. Pesanan yang lewat batas otomatis ditandai terlambat.",
+ "s5": "Ringkasannya dikirim ke WhatsApp pemilik setiap jam delapan malam: yang terlambat, yang belum bergerak, dan yang mendekati batas.",
+ "s6": "Pemilik tahu di mana macetnya dan bisa turun tangan sebelum pelanggan bertanya duluan.",
+ "s7": "Pesanan di usahamu sering telat ketahuan? Ceritakan alurnya ke One Station."
+}
