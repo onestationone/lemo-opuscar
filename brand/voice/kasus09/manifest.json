@@ -8,5 +8,7 @@
  "s4": "Jadi di sistem yang saya bangun, setiap tahap punya batas hari. Pesanan yang lewat batas otomatis ditandai terlambat.",
  "s4_engine": "edge-tts",
  "s5": "Ringkasannya dikirim ke WhatsApp pemilik setiap jam delapan malam: yang terlambat, yang belum bergerak, dan yang mendekati batas.",
- "s5_engine": "edge-tts"
+ "s5_engine": "edge-tts",
+ "s6": "Pemilik tahu di mana macetnya dan bisa turun tangan sebelum pelanggan bertanya duluan.",
+ "s6_engine": "edge-tts"
 }
