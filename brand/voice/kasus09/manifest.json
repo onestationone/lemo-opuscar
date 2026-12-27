@@ -6,5 +6,7 @@
  "s3": "Akibatnya, keterlambatan baru terlihat saat tenggat sudah lewat. Waktu untuk mengejar sudah habis, dan pelanggan sudah kecewa.",
  "s3_engine": "edge-tts",
  "s4": "Jadi di sistem yang saya bangun, setiap tahap punya batas hari. Pesanan yang lewat batas otomatis ditandai terlambat.",
- "s4_engine": "edge-tts"
+ "s4_engine": "edge-tts",
+ "s5": "Ringkasannya dikirim ke WhatsApp pemilik setiap jam delapan malam: yang terlambat, yang belum bergerak, dan yang mendekati batas.",
+ "s5_engine": "edge-tts"
 }
