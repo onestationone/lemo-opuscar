@@ -1,4 +1,6 @@
 {
  "s1": "Aturan sewa diubah hari ini. Apakah booking bulan depan ikut bergeser?",
- "s1_engine": "edge-tts"
+ "s1_engine": "edge-tts",
+ "s2": "Toko sewa kadang perlu menambah waktu cuci, misalnya saat musim hujan ketika kebaya lebih lama kering.",
+ "s2_engine": "edge-tts"
 }
