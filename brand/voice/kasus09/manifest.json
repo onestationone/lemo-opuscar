@@ -1,4 +1,6 @@
 {
  "s1": "Pesanan sudah telat, tapi kamu baru tahu dari pelanggan?",
- "s1_engine": "edge-tts"
+ "s1_engine": "edge-tts",
+ "s2": "Di usaha konveksi, puluhan pesanan bisa berjalan bersamaan. Satu pesanan yang macet di satu meja mudah sekali tenggelam tanpa ada yang sadar.",
+ "s2_engine": "edge-tts"
 }
