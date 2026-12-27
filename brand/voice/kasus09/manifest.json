@@ -10,5 +10,7 @@
  "s5": "Ringkasannya dikirim ke WhatsApp pemilik setiap jam delapan malam: yang terlambat, yang belum bergerak, dan yang mendekati batas.",
  "s5_engine": "edge-tts",
  "s6": "Pemilik tahu di mana macetnya dan bisa turun tangan sebelum pelanggan bertanya duluan.",
- "s6_engine": "edge-tts"
+ "s6_engine": "edge-tts",
+ "s7": "Pesanan di usahamu sering telat ketahuan? Ceritakan alurnya ke One Station.",
+ "s7_engine": "edge-tts"
 }
