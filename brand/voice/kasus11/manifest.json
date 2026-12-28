@@ -10,5 +10,7 @@
  "s5": "Jawabannya dipakai untuk menyarankan gaya, lalu menampilkan produk yang cocok dengan ruangan dan ukuran tersebut.",
  "s5_engine": "edge-tts",
  "s6": "Pembeli datang sudah membawa beberapa pilihan, dan obrolan dengan toko jadi lebih terarah.",
- "s6_engine": "edge-tts"
+ "s6_engine": "edge-tts",
+ "s7": "Produkmu banyak dan pembeli sering bingung? Ceritakan kebutuhanmu ke One Station.",
+ "s7_engine": "edge-tts"
 }
