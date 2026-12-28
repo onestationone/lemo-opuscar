@@ -6,5 +6,7 @@
  "s3": "Akhirnya mereka bertanya ke toko tanpa bayangan yang jelas, atau menutup halaman dan menunda keputusan.",
  "s3_engine": "edge-tts",
  "s4": "Jadi pada website katalog ini, ada kuis singkat. Pertanyaannya sederhana, soal selera, jenis ruangan, dan ukuran ubin yang diinginkan.",
- "s4_engine": "edge-tts"
+ "s4_engine": "edge-tts",
+ "s5": "Jawabannya dipakai untuk menyarankan gaya, lalu menampilkan produk yang cocok dengan ruangan dan ukuran tersebut.",
+ "s5_engine": "edge-tts"
 }
