@@ -2,5 +2,7 @@
  "s1": "Mau renovasi, tapi bingung pilih ubin yang mana?",
  "s1_engine": "edge-tts",
  "s2": "Katalog ubin bisa berisi banyak motif dan ukuran. Pembeli tahu selera rumahnya, tapi belum tentu tahu istilah atau kode produk yang harus dicari.",
- "s2_engine": "edge-tts"
+ "s2_engine": "edge-tts",
+ "s3": "Akhirnya mereka bertanya ke toko tanpa bayangan yang jelas, atau menutup halaman dan menunda keputusan.",
+ "s3_engine": "edge-tts"
 }
