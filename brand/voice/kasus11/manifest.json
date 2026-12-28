@@ -1,4 +1,6 @@
 {
  "s1": "Mau renovasi, tapi bingung pilih ubin yang mana?",
- "s1_engine": "edge-tts"
+ "s1_engine": "edge-tts",
+ "s2": "Katalog ubin bisa berisi banyak motif dan ukuran. Pembeli tahu selera rumahnya, tapi belum tentu tahu istilah atau kode produk yang harus dicari.",
+ "s2_engine": "edge-tts"
 }
